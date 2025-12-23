@@ -1,0 +1,55 @@
+body {
+  background-color: rgb(142, 237, 237);
+}
+
+.navbar {
+  background: #8adee0;
+
+}
+
+.navbar-brand {
+  color: #0428ab;
+}
+
+.hero-section {
+  height: 100vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+    url('images/herobackground.jpg') center/cover no-repeat;
+}
+
+.feature-box {
+  padding: 1.5rem;
+  background: #ffffff;
+  border-radius: 0.5rem;
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+.porforated-line {
+            border-top: 1px dashed #6c757d;
+            margin: 20px 0;
+        }
+
+/* Mobile */
+@media (max-width: 768px) {
+  .hero-section h1 {
+    font-size: 2rem;
+  }
+}
+
+/* Tablet */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .hero-section h1 {
+    font-size: 2.5rem;
+  }
+}
+
+/* Desktop */
+@media (min-width: 1025px) {
+  .hero-section h1 {
+    font-size: 3rem;
+  }
+}
